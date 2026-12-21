@@ -1,4 +1,4 @@
-module github.com/Gogoro/rizz
+module github.com/oleherland/rizz.sh
 
 go 1.24.2
 

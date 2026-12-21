@@ -23,7 +23,7 @@ builds:
       - goos: windows
         goarch: arm64
     ldflags:
-      - -s -w -X github.com/Gogoro/rizz/internal/rizz.Version={{.Version}}
+      - -s -w -X github.com/oleherland/rizz.sh/internal/rizz.Version={{.Version}}
 
 archives:
   - id: rizz

@@ -2,7 +2,7 @@
 # rizz installer
 #
 # Usage:
-#   curl -fsSL https://raw.githubusercontent.com/Gogoro/rizz/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/oleherland/rizz.sh/main/install.sh | sh
 #
 # Environment:
 #   RIZZ_VERSION   pin a specific version (e.g. v0.1.0). default: latest
@@ -10,7 +10,7 @@
 
 set -eu
 
-REPO="Gogoro/rizz"
+REPO="oleherland/rizz.sh"
 BINARY="rizz"
 
 info()  { printf '\033[1;34m==>\033[0m %s\n' "$*"; }
