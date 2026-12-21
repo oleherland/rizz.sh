@@ -39,21 +39,21 @@ You're deep in the zone. Your AI bestie just wrote half a feature. You need to a
 **oneliner (macOS / Linux)** — grabs the right prebuilt binary for your OS and drops it in `~/.local/bin`:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Gogoro/rizz/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/oleherland/rizz.sh/main/install.sh | sh
 ```
 
 **Go devs:**
 
 ```bash
-go install github.com/Gogoro/rizz@latest
+go install github.com/oleherland/rizz.sh@latest
 ```
 
-**Manual:** grab a binary from [Releases](https://github.com/Gogoro/rizz/releases) and drop it on your `$PATH`.
+**Manual:** grab a binary from [Releases](https://github.com/oleherland/rizz.sh/releases) and drop it on your `$PATH`.
 
 **From source:**
 
 ```bash
-git clone https://github.com/Gogoro/rizz.git
+git clone https://github.com/oleherland/rizz.sh.git
 cd rizz
 go build
 mv rizz /usr/local/bin/

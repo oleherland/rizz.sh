@@ -163,8 +163,8 @@ main() {
 
     ok "tag $new_tag pushed"
     info "GitHub Actions will now build and publish the release"
-    info "  watch: https://github.com/Gogoro/rizz/actions"
-    info "  releases: https://github.com/Gogoro/rizz/releases"
+    info "  watch: https://github.com/oleherland/rizz.sh/actions"
+    info "  releases: https://github.com/oleherland/rizz.sh/releases"
 }
 
 main "$@"

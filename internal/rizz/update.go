@@ -16,7 +16,7 @@ import (
 )
 
 const (
-	updateRepo          = "Gogoro/rizz"
+	updateRepo          = "oleherland/rizz.sh"
 	updateCheckInterval = 24 * time.Hour
 	updateHTTPTimeout   = 5 * time.Second
 	updateDownloadTimeout = 60 * time.Second

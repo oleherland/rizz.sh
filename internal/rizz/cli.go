@@ -8,7 +8,7 @@ import (
 	"strings"
 )
 
-// Version is set at build time via -ldflags "-X github.com/Gogoro/rizz/internal/rizz.Version=..."
+// Version is set at build time via -ldflags "-X github.com/oleherland/rizz.sh/internal/rizz.Version=..."
 var Version = "dev"
 
 // Main is the CLI entry point. It parses flags, loads config, discovers the
